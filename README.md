@@ -80,4 +80,4 @@ All requests are `POST` to `api/index.php?a=<action>` with a JSON body, and retu
 
 ## 📄 License
 
-Free to use for learning and personal projects.
+Released under the MIT License.
